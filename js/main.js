@@ -100,8 +100,8 @@ const SITE = {
         'verified workers, and money moves through ZAAD and eDahab mobile money. It has a Flutter mobile app, a React ' +
         'admin portal and a NestJS backend.',
       tech: ['Flutter', 'NestJS', 'TypeScript', 'PostgreSQL', 'React', 'Ant Design', 'AWS S3'],
-      github: '', // <-- add a GitHub link if you make the repo public
-      demo: '',
+      github: 'https://github.com/Abdilahi-developer/unisco-demo', // <-- add a GitHub link if you make the repo public
+      demo: 'https://abdilahi-developer.github.io/unisco-demo/',
       screenshots: [
         'assets/projects/unisco/shot-1.webp', // admin portal dashboard
         'assets/projects/unisco/shot-2.webp', // mobile app: log in, jobs, verified profile
